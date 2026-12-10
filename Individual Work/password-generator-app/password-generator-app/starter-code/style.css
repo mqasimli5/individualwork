@@ -1,0 +1,197 @@
+body {
+    background-color: #100f15;
+    font-family: monospace;
+    width: 100vw;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+h1 {
+    font-size: 22px;
+    color: #868492;
+    margin-bottom: 30px;
+}
+
+.result {
+    width: 540px;
+    height: 80px;
+    background-color: #24232b;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#scramble {
+    color: #58575f;
+    font-size: 25px;
+    margin-left: 22px;
+}
+
+.copyicon {
+    background: none;
+    border: none;
+    margin-right: 22px;
+}
+
+.main {
+    margin-top: 24px;
+    width: 476px;
+    height: 410px;
+    padding: 32px;
+    background-color: #24232b;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.firstline {
+    display: flex;
+    width: 476px;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 20px;
+}
+
+.characterlength {
+    font-size: 16px;
+    margin-top: 5px;
+    color: #e6e5ea;
+}
+
+.zero {
+    font-size: 25px;
+    color: #a2e4a7;
+}
+
+.passwordinput {
+    appearance: none;
+    border: none;
+    height: 8px;
+    width: 476px;
+    background-color: #18171f;
+}
+
+/*had to use ai for that*/
+/* the dark track */
+.passwordinput::-moz-range-track {
+    height: 8px;
+    background: #18171f;
+}
+
+/* the green part to the left of the thumb */
+.passwordinput::-moz-range-progress {
+    height: 8px;
+    background: #a4ffaf;
+}
+
+/* the round handle */
+.passwordinput::-moz-range-thumb {
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background: #e6e5ea;
+    border: 2px solid #e6e5ea;
+}
+
+/* hover: dark thumb with a green border */
+.passwordinput::-moz-range-thumb:hover {
+    background: #18171f;
+    border-color: #a4ffaf;
+}
+
+/* keyboard focus */
+.passwordinput:focus-visible::-moz-range-thumb {
+    outline: 2px solid #e6e5ea;
+    outline-offset: 3px;
+}
+
+.checkboxes {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding-top: 20px;
+    gap: 8px;
+}
+
+.lilcheckbox {
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    background: none;
+    border: 2px solid white;
+    margin: 0;
+}
+
+.lilcheckbox:checked {
+    background-color: #a4ffaf;
+    border-color: #a4ffaf;
+    background-image: url("./assets/images/icon-check.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.lillabel {
+    margin-left: 24px;
+    color: white;
+    font-size: 16px;
+}
+
+.lilcheckboxes {
+    display: flex;
+    flex-direction: row;
+    margin: 5px 0;
+}
+
+.strength {
+    color: #58575f;
+    font-size: 20px;
+    width: 412px;
+    min-height: 70px;
+    padding: 0 32px;
+    margin: 0 auto;
+    margin-top: 25px;
+    background-color: #18171f;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.barring {
+    display: flex;
+    justify-content: space-evenly;
+    margin-right: 1.3vw;
+}
+
+.bar {
+    height: 25px;
+    width: 7.1px;
+    margin: 0 4px;
+    border: 2px solid #edecf4;
+}
+
+.generate {
+    font-family: inherit; font-weight: bold; font-size: 18px;
+    background: none;
+    border: none;
+    font-size: 16px;
+    color: #0e2c11;
+    margin: 10px;
+}
+
+.last {
+    background-color: #a4ffaf;
+    width: 476px;
+    min-height: 50px;
+    margin: 32px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.arrowimage {
+    width: 12px;
+    height: 12px;
+}

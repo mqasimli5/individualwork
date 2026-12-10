@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+    <link rel="stylesheet" href="style.css">
+  
+    <title>Frontend Mentor | Password generator app</title>
+  </head>
+  <body>
+    <h1>Password Generator</h1>
+    <div class="result">
+      <span id="scramble">P4$5W0rD!</span>
+      <button type="button" class="copyicon">
+        <img src="./assets/images/icon-copy.svg">
+      </button>
+    </div>
+    <div class="main">
+      <div class="firstline">
+        <label for="length" class="characterlength">Character Length</label>
+        <span class="zero">0</span>
+      </div>
+      <input id="length" type="range" min="0" max="20" value="0" class="passwordinput">
+      <div class="checkboxes">
+        <div class="lilcheckboxes">
+          <input class="lilcheckbox" id="checkbox1" type="checkbox">
+          <label class="lillabel" for="checkbox1">Include Uppercase Letters</label>
+        </div>
+        <div class="lilcheckboxes">
+          <input id="checkbox2" class="lilcheckbox" type="checkbox">
+          <label for="checkbox2" class="lillabel">Include Lowercase Letters</label>
+        </div>
+        <div class="lilcheckboxes">
+          <input class="lilcheckbox" id="checkbox3" type="checkbox">
+          <label for="checkbox3" class="lillabel">Include Numbers</label>
+        </div>
+        <div class="lilcheckboxes">
+          <input class="lilcheckbox" id="checkbox4" type="checkbox">
+          <label for="checkbox4" class="lillabel">Include Symbols</label>
+        </div>
+      </div>
+      <div class="strength">
+        <span class="strengthword">STRENGTH</span>
+        <div class="barring">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+      </div>
+      <div class="last">
+        <button type="button" class="generate">GENERATE</button>
+        <img src="./assets/images/icon-arrow-right.svg" class="arrowimage">
+      </div>
+    </div>
+  </body>
+</html>
